@@ -9,7 +9,7 @@ Enter name `expensedb` for the database, and create a **SYSTEM** user password. 
 
 Existing settings may be left as-is.  Click **Create** to create.
 
-![](https://user-images.githubusercontent.com/377404/39138254-663f9416-46d4-11e8-9d20-7443e9d5091a.png)
+![](https://user-images.githubusercontent.com/377404/42245454-c064fb30-7ecd-11e8-8fb1-d3c4a6fdd1f5.png)
 
 You'll be navigated to the Events window, where you can monitor the creation status for the few minutes it will take to create the db.  
 
