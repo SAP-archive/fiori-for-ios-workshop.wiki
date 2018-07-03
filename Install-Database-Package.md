@@ -17,7 +17,7 @@ You may safely navigate from the Events window.  When completed, an Event will b
 
 ![](https://user-images.githubusercontent.com/377404/39138256-66822b46-46d4-11e8-9764-4b1ff5323f79.png)
 
-## Create DB Developer user, and grant permissions
+## Create DB developer user, and grant permissions
 The SYSTEM user should not be used for developing on the database, so you'll need to create a developer user which will have rights to import and publish the database package.
 
 While on the **Database: expensesdb - Overview** page, click on the **Overview tab**, click on the **Administration Tools: SAP HANA Cockpit** link, and log-in with the SYSTEM user and password you created above.  
@@ -44,7 +44,7 @@ A new userID will be proposed, and you need to supply a user password.  When sub
 
 > Note:  the console may indicate that a number of privilege grants have failed due to insufficent privileges.  For the purpose of this project, you may ignore these warnings.
 
-Switch to the newly created user (**USER1** by default) in **Security > Users**, switch to the **Granted Roles** tab, and click the TODO: add plus button icon)() button to add privileges.  
+Switch to the newly created developer user (**USER1** by default) in **Security > Users**, switch to the **Granted Roles** tab, and click the TODO: add plus button icon)() button to add privileges.  
 
 ![](https://user-images.githubusercontent.com/377404/39138266-67b098f4-46d4-11e8-8948-453e6962738e.png)
 
@@ -62,7 +62,7 @@ Make sure you remember your passwords for both **SYSTEM** and your new developer
 
 Click the 'power' button in the upper right to log-out as **SYSTEM**, so that you can log back in as **USER1** (or your own Developer user ID).
 
-After logging out as **SYSTEM**, enter the user ID and password of your Developer user to log in as your Developer (**USER1**).  You'll immediately be prompted to change the Developer user's password.
+After logging out as **SYSTEM**, enter the user ID and password of your developer user to log in as your Developer (**USER1**).  You'll immediately be prompted to change the developer user's password.
 
 ![](https://user-images.githubusercontent.com/377404/39138268-67fb9188-46d4-11e8-932e-cf01ac7606d4.png)
 
