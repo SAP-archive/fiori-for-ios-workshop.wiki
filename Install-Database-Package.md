@@ -98,10 +98,10 @@ Log out of **SYSTEM** user (for the last time), and back-in as **USER1** (or you
 At this point, your user should be able to access the database via OData.  To verify this try the following URL:
 
 ```
-https://<database name><hana trial name>.hanatrial.ondemand.com/codejam/saptravelexpense/services/travelexpense.xsodata/expensereport
+https://<database name><hana trial name>.hanatrial.ondemand.com/codejam/saptravelexpense/services/travelexpense.xsodata/ExpenseReportItem
 
 //e.g.:
-https://expensedbi826181trial.hanatrial.ondemand.com/codejam/saptravelexpense/services/travelexpense.xsodata/expensereport
+https://expensedbi826181trial.hanatrial.ondemand.com/codejam/saptravelexpense/services/travelexpense.xsodata/ExpenseReportItem
 ```
 
 You should see a regular OData response, with one or more expense report entries.
