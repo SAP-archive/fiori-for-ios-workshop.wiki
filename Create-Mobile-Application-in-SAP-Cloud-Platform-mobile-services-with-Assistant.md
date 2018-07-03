@@ -30,7 +30,7 @@ Click **Allow**, and the connection URLs will be imported into a new Account for
 
 ![](https://user-images.githubusercontent.com/377404/42200219-1259c97a-7e47-11e8-973e-e81c8dac3983.png)
 
-Give the new account a name:  **Neo Trial**, and choose either *Basic Authentication* or *SAML*. 
+Give the new account a name:  **Neo Trial**, and choose either *Basic Authentication* or *SAML*.  (Basic Authentication only requires you to enter your password once, and is more convenient).
 
 ![](https://user-images.githubusercontent.com/377404/42200220-127571ac-7e47-11e8-8bc5-4c38e7717b05.png)
 
