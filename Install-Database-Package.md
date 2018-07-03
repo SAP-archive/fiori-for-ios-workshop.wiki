@@ -28,7 +28,7 @@ You'll be informed that you do not yet have the requisite privileges; click "OK"
 
 ![](https://user-images.githubusercontent.com/377404/39138260-66c68f5c-46d4-11e8-9283-050c12bcc23f.png)
 
-When completed, you will land the **SAP HANA Database Administration** dashboard.
+When completed, you will land on the **SAP HANA Database Administration** dashboard.
 
 ![](https://user-images.githubusercontent.com/377404/39138261-66fa1c6e-46d4-11e8-95ba-6d943e90397c.png)
 
