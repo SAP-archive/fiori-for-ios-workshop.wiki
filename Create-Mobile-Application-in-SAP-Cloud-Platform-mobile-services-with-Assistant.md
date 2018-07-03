@@ -4,10 +4,14 @@ To connect the **TravelExpenses** app target in the repository to the database y
 
 You can always access **Accounts** by clicking on the 'gear' icon in the home screen of the Assistant to get to the **Settings** menu.  But, it is much simpler to setup the account by launching a link from the Mobile Services cockpit **Important Links** page.   
 
-Login to SAP Cloud Platform, and navigate to the Mobile Services cockpit.  
+Login to SAP Cloud Platform, and navigate to the Mobile Services overview page, named **Development & Operations, std**  
+
+> Search for the string: `operation` to filter 
 
 ![screen shot 2018-07-02 at 9 16 28 pm](https://user-images.githubusercontent.com/377404/42200041-69758664-7e46-11e8-9df3-ef2235aa1da7.png)
 
+
+In the **Take Action** list, click **Go to Service** to go to the cockpit.
 ![screen shot 2018-07-02 at 9 16 35 pm](https://user-images.githubusercontent.com/377404/42200063-7d63ae76-7e46-11e8-82f5-4062f264c689.png)
 
 ![screen shot 2018-07-02 at 9 16 58 pm](https://user-images.githubusercontent.com/377404/42200064-7d7f02d4-7e46-11e8-9303-1c2818decaa8.png)
