@@ -44,7 +44,7 @@ A new userID will be proposed, and you need to supply a user password.  When sub
 
 > Note:  the console may indicate that a number of privilege grants have failed due to insufficent privileges.  For the purpose of this project, you may ignore these warnings.
 
-Switch to the newly created developer user (**USER1** by default) in **Security > Users**, switch to the **Granted Roles** tab, and click the TODO: add plus button icon)() button to add privileges.  
+Switch to the newly created developer user (**USER1** by default) in **Security > Users**, switch to the **Granted Roles** tab, and click the green **+** button to add privileges.  
 
 ![](https://user-images.githubusercontent.com/377404/39138266-67b098f4-46d4-11e8-8948-453e6962738e.png)
 
