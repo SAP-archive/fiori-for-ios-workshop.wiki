@@ -1,3 +1,5 @@
+#***Deprecated:  Use `Install SAPTravelExpense.war` guide instead***
+
 This guide will help you install the **DatabasePackage.tgz**.
 
 ## Create Database
