@@ -6,7 +6,7 @@ You can always access **Accounts** by clicking on the 'gear' icon in the home sc
 
 Login to SAP Cloud Platform, and navigate to the Mobile Services overview page, named **Development & Operations, std**  
 
-> Search for the string: `operation` to filter 
+> Search for the string: `operation` to filter
 
 ![screen shot 2018-07-02 at 9 16 28 pm](https://user-images.githubusercontent.com/377404/42200041-69758664-7e46-11e8-9df3-ef2235aa1da7.png)
 
@@ -22,7 +22,7 @@ In the bottom left of the page, click on the **Important Links** tab.
 
 In section of the page entitled **SAP Cloud Platform SDK Tools**, click the link named **Importing URLs directly (only supported by iOS Assistant)**.  
 
-You'll be prompted by a modal: "Do you want to allow this page to open "SAP Cloud Platform SDK for iOS Assistant?". 
+You'll be prompted by a modal: "Do you want to allow this page to open "SAP Cloud Platform SDK for iOS Assistant?".
 
 ![screen shot 2018-07-02 at 9 17 13 pm](https://user-images.githubusercontent.com/377404/42200066-7db1476c-7e46-11e8-8a57-ba52c8424e5b.png)
 
@@ -30,11 +30,15 @@ Click **Allow**, and the connection URLs will be imported into a new Account for
 
 ![](https://user-images.githubusercontent.com/377404/42200219-1259c97a-7e47-11e8-973e-e81c8dac3983.png)
 
-Give the new account a name:  **Neo Trial**, and choose either *Basic Authentication* or *SAML*.  (Basic Authentication only requires you to enter your password once, and is more convenient).
+Give the new account a name:  **Neo Trial**, and choose *SAML* authentication.
+
+> Basic authentication is also valid, but requires that you maintain your password changes in the future.
 
 ![](https://user-images.githubusercontent.com/377404/42200220-127571ac-7e47-11e8-8bc5-4c38e7717b05.png)
 
 If you choose Basic, supply the username & password that you use to authenticate to SAP Cloud Platform.  If you choose SAML, you'll be prompted to enter credentials later, when interacting with the SAP Cloud Platform services.
+
+On success, you may close the **Accounts** window.
 
 ## Create new Xcode project with Assistant
 
@@ -46,27 +50,24 @@ On the **Cloud Configuration** screen, select the target Mobile Services Account
 
 ![](https://user-images.githubusercontent.com/377404/42200230-1386feee-7e47-11e8-9f4b-7f2efcbcca6e.png)
 
-On the **OData Services** screen, click the '+' button to add a **New Destination**.  In the **Create New Destination** form on the **General** tab, select a Destination name:  **expensedb**. 
+On the **OData Services** screen, click the '+' button to add a **New Destination**.  In the **Create New Destination** form on the **General** tab, select a Destination name:  **expensedb**.
 
-Enter the Backend URL of the `travelexpense.xsodata` service, that was validated above:  
+Enter the Backend URL of the **//TODO:  insert URL of OData root** service, that was validated above:  
 
-    https://<database name><hana trial name>.hanatrial.ondemand.com/codejam/saptravelexpense/services/travelexpense.xsodata/
-
-    e.g.:
-    https://expensedbi826181trial.hanatrial.ondemand.com/codejam/saptravelexpense/services/travelexpense.xsodata/
+    // TODO:  put example here
 
 
 ![](https://user-images.githubusercontent.com/377404/42200224-12dc4daa-7e47-11e8-8faf-3b04bdc4b42c.png)
 
 Explore the **Advanced destination options**, and ensure that the Proxy type is set to **Internet**, and URL rewrite mode is set to **Rewrite URL**.
 
-***Before*** clicking OK, switch to the **Authentication** tab.  Pick **Basic Authentication** from the Authentication Type drop-down, and enter the username & password of the *Developer user* of the database (USER1).  
+***Before*** clicking OK, switch to the **Authentication** tab.  Pick **No Authentication** from the Authentication Type drop-down.  
 
 ![](https://user-images.githubusercontent.com/377404/42200225-12f3c278-7e47-11e8-8f05-a7b3d77cbdd4.png)
 
 Now, it is ok to click **OK**, then click **Next** on the OData Services screen.
 
-On the **Optional Features** screen, leave the default options checked, except:  switch the OData Provider to **User Offline OData**.
+On the **Optional Features** screen, leave the default options checked, except:  switch the OData Provider to **Use Offline OData**.
 
 ![](https://user-images.githubusercontent.com/377404/42200226-1310909c-7e47-11e8-8cbf-536becc09fac.png)
 ![](https://user-images.githubusercontent.com/377404/42200227-133027cc-7e47-11e8-94ad-5a3a6dfa520b.png)
