@@ -1,4 +1,4 @@
-To connect the **TravelExpenses** app target in the repository to the database you just setup, the last step is to configure the mobile application in SAP Cloud Platform mobile services.  You may login to the mobile services cockpit directly for the setup, but it is also informative to use the Assistant to create the configuration, while generating the scaffolding code for a new app on the service.
+To connect the **TravelExpenses** app target in the repository to the sample **saptravelexpense** service, you must configure the mobile application in SAP Cloud Platform mobile services.  You may login to the mobile services cockpit directly for the setup, but it is also instructive to use the Assistant to create the configuration, while generating a template app for navigating the service.
 
 ## Add mobile services account to Assistant
 
