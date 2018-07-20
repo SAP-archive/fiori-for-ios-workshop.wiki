@@ -42,11 +42,11 @@ On success, you may close the **Accounts** window.
 
 In the home screen of the Assistant, click the '+' button in the upper right to start a new xcode project.  On the **Project Properties** screen, select a product name:  **Entity Viewer**, and click **Next**.
 
-![](https://user-images.githubusercontent.com/377404/42200222-12a9464e-7e47-11e8-8d72-185717f56732.png)
+![](https://raw.githubusercontent.com/wiki/SAP/fiori-for-ios-workshop/images/ProjectProperties.png)
 
 On the **Cloud Configuration** screen, select the target Mobile Services Account from the dropdown.  In the **Create** form below, pick an Application Name: **SAP Travel Expense**, and Application Identifier:  **com.sample.saptravelexpense**.  Select Authentication Type:  **No Authentication**.
 
-![](https://user-images.githubusercontent.com/377404/42200230-1386feee-7e47-11e8-9f4b-7f2efcbcca6e.png)
+![](https://raw.githubusercontent.com/wiki/SAP/fiori-for-ios-workshop/images/CloudConfiguration.png)
 
 On the **OData Services** screen, click the '+' button to add a **New Destination**.  In the **Create New Destination** form on the **General** tab, select a Destination name:  **saptravelexpense**.
 
@@ -55,30 +55,30 @@ Enter the **Application URL** of the **saptravelexpense** Java Application:
     https://saptravelexpense<#Trial Account Name#>.hanatrial.ondemand.com/SAPTravelExpense
 
 
-![](https://user-images.githubusercontent.com/377404/42200224-12dc4daa-7e47-11e8-8faf-3b04bdc4b42c.png)
+![](https://raw.githubusercontent.com/wiki/SAP/fiori-for-ios-workshop/images/Destination_general.png)
 
 Explore the **Advanced destination options**, and ensure that the Proxy type is set to **Internet**, and URL rewrite mode is set to **Rewrite URL**.
 
 ***Before*** clicking OK, switch to the **Authentication** tab.  Pick **No Authentication** from the Authentication Type drop-down.  
 
-![](https://user-images.githubusercontent.com/377404/42200225-12f3c278-7e47-11e8-8f05-a7b3d77cbdd4.png)
+![](https://raw.githubusercontent.com/wiki/SAP/fiori-for-ios-workshop/images/Destination_authentication.png)
 
 Now, it is ok to click **OK**, then click **Next** on the OData Services screen.
 
 On the **Optional Features** screen, leave the default options checked, except:  switch the OData Provider to **Use Offline OData**.
 
-![](https://user-images.githubusercontent.com/377404/42200226-1310909c-7e47-11e8-8cbf-536becc09fac.png)
-![](https://user-images.githubusercontent.com/377404/42200227-133027cc-7e47-11e8-94ad-5a3a6dfa520b.png)
+![](https://raw.githubusercontent.com/wiki/SAP/fiori-for-ios-workshop/images/OptionalFeatures_1.png)
+![](https://raw.githubusercontent.com/wiki/SAP/fiori-for-ios-workshop/images/OptionalFeatures_2.png)
 
 Click **Finish**.  An activity indicator will spin for several seconds, then a new Xcode application project will launch.
 
-![](https://user-images.githubusercontent.com/377404/42200228-1348f112-7e47-11e8-96b5-bc05179f8421.png)
+![](https://raw.githubusercontent.com/wiki/SAP/fiori-for-ios-workshop/images/GeneratedApp.png)
 
 ## Run the generated project
 
 To run the generated project, select a simulator, or, to run on device, select a **Development Team** in the target **Signing** settings.
 
-![](https://user-images.githubusercontent.com/377404/42200381-d0978256-7e47-11e8-8106-23864ffb15ca.png)
+![](https://raw.githubusercontent.com/wiki/SAP/fiori-for-ios-workshop/images/SetDevTeam.png)
 
 You should go through the generated onboarding screens, then see a table view listing the collections in the **saptravelexpense** schema.
 
