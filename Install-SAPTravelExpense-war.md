@@ -22,7 +22,10 @@ This guide will help you install the **SAPTravelExpense.war**.
 
 ![](https://raw.githubusercontent.com/wiki/SAP/fiori-for-ios-workshop/images/UpdateApplication.png)
 
-6.	Once the Backend is uploaded, click on **Start** to start the OData service.  This takes ~ 1 minute, and when complete, the service state will reflect **Started**.
+6.	On successful deployment, you'll be prompted to start the service in order to activate it.  Click on **Start** to start the OData service.  
+![](https://raw.githubusercontent.com/wiki/SAP/fiori-for-ios-workshop/images/UpdateApplication_success.png)
+
+    This takes ~ 1 minute, and when complete, the service state for the application will reflect **Started**.
 ![](https://raw.githubusercontent.com/wiki/SAP/fiori-for-ios-workshop/images/JavaApplications_started.png)
 
 7.  Click the link for the **saptravelexpense** Java Application, to navigate to the **Overview** page for the application.   Under **Application URLs**, click the url link beginning with `https://saptravelexpense<#...#>`.  ![](https://raw.githubusercontent.com/wiki/SAP/fiori-for-ios-workshop/images/JavaApplication_overview.png)
