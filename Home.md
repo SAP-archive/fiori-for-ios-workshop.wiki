@@ -13,5 +13,5 @@ follow the [tutorial](https://github.com/SAP/fiori-for-ios-workshop/wiki/Install
 ### Create Mobile Application in SAP Cloud Platform mobile services with Assistant
 Follow the [tutorial](https://github.com/SAP/fiori-for-ios-workshop/wiki/Create-Mobile-Application-in-SAP-Cloud-Platform-mobile-services-with-Assistant) to create a new application in mobile services, using the Assistant.
 
-## customising TravelExpense app to work with the Odata Service
+## Customising TravelExpense app to work with the Odata Service
 follow this [tutorial](https://github.com/SAP/fiori-for-ios-workshop/wiki/Configure-TravelExpense-App) to enable the TravelExpense application in this Git to work with the OData service
