@@ -8,8 +8,9 @@ To point the reference application to the newly-created configuration, edit the 
 
 ![image016](https://user-images.githubusercontent.com/28980634/43203942-d61c9ff6-901f-11e8-8eb0-0df7b2e6c62b.png)
 
-` let TRIALACCOUNT: String = <#My Trial Account Name#> // e.g.: "pxxxxxtrial"
-let APPLICATIONID: String = <#My Application ID#> // e.g. "com.sap.expense"
-let DESTINATION: String = <#My Destination Name#> // "com.sap.expense" (does not need to match APPLICATIONID) `
-
+ ```swift
+ let TRIALACCOUNT: String = <#My Trial Account Name#> // e.g.: "i826181trial"	 let TRIALACCOUNT: String = <#My Trial Account Name#> // e.g.: "i826181trial"
+ let APPLICATIONID: String = <#My Application ID#> // "com.sap.expense"	 let APPLICATIONID: String = <#My Application ID#> // "com.sap.expense"
+ let DESTINATION: String = <#My Destination Name#> // "com.sap.expense" (does not need to match APPLICATIONID)	 let DESTINATION: String = <#My Destination Name#> // "com.sap.expense" (does not need to match APPLICATIONID)
+ ```
 Then, you should be able to build & run.
