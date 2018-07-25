@@ -1,5 +1,3 @@
-# Download and installation
-
 ## Tools installation
 make sure all of the [requirements](https://github.com/SAP/fiori-for-ios-workshop/blob/master/README.md#requirements) are full filled.
 
