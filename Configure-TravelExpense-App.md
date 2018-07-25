@@ -1,7 +1,7 @@
 ## Export SAP SDK Frameworks
 Launch the Assistant. From the SAP Cloud Platform SDK for iOS Assistant menu, choose the Export Frameworks item to install the SDK frameworks to the /frameworks directory in the local repository.
 
-[image015](https://user-images.githubusercontent.com/28980634/43195824-7919c37e-9006-11e8-911b-b7c879164b27.png)
+![image015](https://user-images.githubusercontent.com/28980634/43195824-7919c37e-9006-11e8-911b-b7c879164b27.png)
 
 ## Run the Reference App
 To point the reference application to the newly-created configuration, edit the following properties in AppDelegate.swift.
