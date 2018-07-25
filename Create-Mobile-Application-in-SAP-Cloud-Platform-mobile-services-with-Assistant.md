@@ -36,7 +36,7 @@ Give the new account a name:  **Neo Trial**, and choose *SAML* authentication.
 
 ![](https://user-images.githubusercontent.com/377404/42200220-127571ac-7e47-11e8-8bc5-4c38e7717b05.png)
 
-On success, you may close the **Accounts** window.
+On success, you may close the Accounts window.
 
 ## Create new Xcode project with Assistant
 
@@ -44,22 +44,22 @@ In the home screen of the Assistant, click the '+' button in the upper right to 
 
 ![](https://raw.githubusercontent.com/wiki/SAP/fiori-for-ios-workshop/images/ProjectProperties.png)
 
-On the **Cloud Configuration** screen, select the target Mobile Services Account from the dropdown.  In the **Create** form below, pick an Application Name: **SAP Travel Expense**, and Application Identifier:  **com.sample.saptravelexpense**.  Select Authentication Type:  **No Authentication**.
+On the **Cloud Configuration** screen, select the target Mobile Services Account from the dropdown.  In the Create form below
+* **Name**: **SAP Travel Expense**
+* **Application Identifier**:  **com.sample.saptravelexpense** 
+* **Authentication Type**:  **No Authentication**
 
 ![](https://raw.githubusercontent.com/wiki/SAP/fiori-for-ios-workshop/images/CloudConfiguration.png)
 
 On the **OData Services** screen, click the '+' button to add a **New Destination**.  In the **Create New Destination** form on the **General** tab, select a Destination name:  **saptravelexpense**.
 
-Enter the **Application URL** of the **saptravelexpense** Java Application:  
-
-    https://saptravelexpense<#Trial Account Name#>.hanatrial.ondemand.com/SAPTravelExpense
-
+Enter the root URL of the **saptravelexpense** Java Application deployed in the [Install SAPTravelExpense.war tutorial](https://github.com/SAP/fiori-for-ios-workshop/wiki/Install-SAPTravelExpense-war#odata-root)
 
 ![](https://raw.githubusercontent.com/wiki/SAP/fiori-for-ios-workshop/images/Destination_general.png)
 
 Explore the **Advanced destination options**, and ensure that the Proxy type is set to **Internet**, and URL rewrite mode is set to **Rewrite URL**.
 
-***Before*** clicking OK, switch to the **Authentication** tab.  Pick **No Authentication** from the Authentication Type drop-down.  
+Before clicking OK, switch to the **Authentication** tab.  Pick **No Authentication** from the Authentication Type drop-down.  
 
 ![](https://raw.githubusercontent.com/wiki/SAP/fiori-for-ios-workshop/images/Destination_authentication.png)
 
