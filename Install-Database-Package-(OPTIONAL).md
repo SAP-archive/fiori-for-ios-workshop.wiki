@@ -1,6 +1,6 @@
-#***Deprecated:  Use `Install SAPTravelExpense.war` guide instead***
+#***Deprecated:  Use this [tutorial](https://github.com/SAP/fiori-for-ios-workshop/wiki/Install-SAPTravelExpense-war) guide instead***
 
-This guide will help you install the **DatabasePackage.tgz**.
+**This guide will show how to create a HANA Database and build an OData Service on top of it. This is all optional as an other [tutorial](https://github.com/SAP/fiori-for-ios-workshop/wiki/Install-SAPTravelExpense-war) shows how to deploy a working Odata Service.**
 
 ## Create Database
 In [SAP Cloud Platform Cockpit](https://account.hanatrial.ondemand.com), **Neo Trial**, select **SAP HANA / SAP ASE > Database & Schemas**.  Click **New** to create a new Database.  
